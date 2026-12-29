@@ -1,5 +1,5 @@
 # Hearth and Heir
 
-An idle medieval village tycoon for Android.
+An idle medieval village tycoon for Android 8.0 or newer.
 
-This is an early test version. Download the APK from [Releases](../../releases).
+This is an early test version (0.1.1). [Download the APK](../../raw/claude/project-thread-k7cpjd/hearth-and-heir.apk) and open it on your phone.
